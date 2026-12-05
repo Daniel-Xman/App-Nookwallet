@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NookWallet</title>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="ja" href="https://YOURNAME.github.io/App-Nookwallet/ja/">
+<link rel="alternate" hreflang="en" href="https://YOURNAME.github.io/App-Nookwallet/en/">
+<link rel="alternate" hreflang="x-default" href="https://YOURNAME.github.io/App-Nookwallet/en/">
+<script>
+  // 静默分流：ja → /ja/，其他 → /en/。无选项、无记忆、无感
+  var lang = (navigator.language || 'en').toLowerCase();
+  location.replace(lang.indexOf('ja') === 0 ? '/App-Nookwallet/ja/' : '/App-Nookwallet/en/');
+</script>
+</head>
+<body>
+<!-- 爬虫兜底：JS 被禁时给出两个入口（人类用户看不到，因为 JS 会先跳走） -->
+<a href="/App-Nookwallet/ja/">日本語</a> · <a href="/App-Nookwallet/en/">English</a>
+</body>
+</html>
