@@ -14,7 +14,11 @@
 <meta name="theme-color" content="#ffffff">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: -apple-system, "Helvetica Neue", sans-serif; color: #1a1a1a; background: #fff; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: -apple-system, "Helvetica Neue", sans-serif;
+    color: #1a1a1a; background: #fff; line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
   .container { max-width: 640px; margin: 0 auto; padding: 0 24px; }
   .hero { text-align: center; padding: 72px 0 48px; }
   .hero h1 { font-size: 30px; font-weight: 900; letter-spacing: -.01em; line-height: 1.35; }
@@ -22,16 +26,23 @@
   .cta { display: inline-block; margin-top: 36px; }
   .cta img { height: 52px; }
   .badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
-  .badge { font-size: 12px; font-weight: 700; padding: 8px 14px; border: 1.5px solid #1a1a1a; border-radius: 999px; }
+  .badge {
+    font-size: 12px; font-weight: 700; color: #1a1a1a;
+    padding: 8px 14px; border: 1.5px solid #1a1a1a; border-radius: 999px;
+  }
   .section { padding: 40px 0 8px; }
   .section > h2 { font-size: 20px; font-weight: 900; margin-bottom: 20px; }
   .pillar { padding: 28px 0; border-top: 1px solid #eee; display: flex; gap: 20px; align-items: flex-start; }
   .pillar .icon { font-size: 26px; line-height: 1.5; flex-shrink: 0; }
   .pillar h3 { font-size: 16px; font-weight: 800; }
   .pillar p { font-size: 14px; color: #555; margin-top: 6px; }
-  .price { margin: 40px 0; padding: 36px 28px; text-align: center; background: #f5f5f5; border-radius: 20px; }
+  .price {
+    margin: 40px 0; padding: 36px 28px; text-align: center;
+    background: #f5f5f5; border-radius: 20px;
+  }
   .price .label { font-size: 12px; font-weight: 800; letter-spacing: .15em; color: #888; }
   .price .amount { font-size: 38px; font-weight: 900; margin-top: 6px; }
+  .price .pro { font-size: 15px; font-weight: 800; margin-top: 4px; }
   .price .note { font-size: 13px; color: #777; margin-top: 10px; }
   .maker { margin: 24px 0; padding: 32px 4px; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
   .maker h2 { font-size: 17px; font-weight: 800; margin-bottom: 12px; }
@@ -69,7 +80,7 @@
       <div class="icon">💳</div>
       <div>
         <h3>One charge. Then nothing. Forever.</h3>
-        <p>A typical budget app costs around $8/month — that's nearly $300 over three years, whether you use it or not. NookWallet is a one-time purchase of $9.99. That's it.</p>
+        <p>A typical budget app costs around $8/month — that's nearly $300 over three years, whether you use it or not. NookWallet is a single one-time purchase. That's it.</p>
       </div>
     </div>
     <div class="pillar">
@@ -90,7 +101,7 @@
       <div class="icon">✍️</div>
       <div>
         <h3>Log an expense in 3 seconds. No categories.</h3>
-        <p>You only enter the amount. Deciding "food or dining out" every single time is why budgets die. Your bank statement already does the sorting — NookWallet just answers one question: how much can I still spend this month?</p>
+        <p>You only enter the amount. Deciding "food or dining out" every single time is why budgets die. Your bank statement has the breakdown — NookWallet just answers one question: how much can I still spend this month?</p>
       </div>
     </div>
     <div class="pillar">
@@ -105,7 +116,8 @@
   <section class="price">
     <div class="label">ONE-TIME PURCHASE</div>
     <div class="amount">Start for free</div>
-    <div class="note">Pro is a single one-time purchase of $9.99 (Family Sharing included).<br>Unlocks unlimited bank accounts and 12 months of full history.<br>No recurring charges. Ever.</div>
+    <div class="pro">Pro is a single one-time purchase (Family Sharing included)</div>
+    <div class="note">Unlocks unlimited bank accounts and 12 months of full history.<br>No recurring charges. Ever.</div>
   </section>
 
   <section class="maker">
@@ -126,7 +138,7 @@
     </details>
     <details>
       <summary>Is it really not a subscription?</summary>
-      <p>Correct. Pro is a single one-time purchase of $9.99. No free trial that converts, no annual plan, no dark patterns. Restore anytime with your Apple ID.</p>
+      <p>Correct. Pro is a single one-time purchase. No free trial that converts, no annual plan, no dark patterns. Restore anytime with your Apple ID.</p>
     </details>
     <details>
       <summary>Why are there no categories?</summary>
@@ -135,7 +147,7 @@
   </section>
 
   <footer>
-    NookWallet · indie-made · made with care in Japan<br>
+    NookWallet · indie-made · made with care<br>
     <a href="https://daniel-xman.github.io/app-legal/?app=Nookwallet">Privacy Policy</a>
   </footer>
 
