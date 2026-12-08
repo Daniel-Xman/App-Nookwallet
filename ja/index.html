@@ -14,7 +14,6 @@
     <meta name="theme-color" content="#ffffff">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
         body {
             font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
             color: #1a1a1a;
@@ -22,76 +21,41 @@
             line-height: 1.9;
             -webkit-font-smoothing: antialiased;
         }
-
         .container { max-width: 640px; margin: 0 auto; padding: 0 24px; }
-
         .hero { text-align: center; padding: 72px 0 48px; }
-
         .hero h1 { font-size: 30px; font-weight: 900; letter-spacing: .02em; line-height: 1.5; }
-
         .hero .sub { margin-top: 14px; font-size: 16px; color: #666; }
-
         .cta { display: inline-block; margin-top: 36px; }
-
         .cta img { height: 52px; }
-
         .badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
-
         .badge {
-            font-size: 12px;
-            font-weight: 700;
-            color: #1a1a1a;
-            padding: 8px 14px;
-            border: 1.5px solid #1a1a1a;
-            border-radius: 999px;
+            font-size: 12px; font-weight: 700; color: #1a1a1a;
+            padding: 8px 14px; border: 1.5px solid #1a1a1a; border-radius: 999px;
         }
-
+        .langs { margin-top: 18px; font-size: 11px; color: #999; letter-spacing: 0.05em; }
         .section { padding: 40px 0 8px; }
-
         .section > h2 { font-size: 20px; font-weight: 900; margin-bottom: 20px; }
-
         .pillar { padding: 28px 0; border-top: 1px solid #eee; display: flex; gap: 20px; align-items: flex-start; }
-
         .pillar .icon { font-size: 26px; line-height: 1.5; flex-shrink: 0; }
-
         .pillar h3 { font-size: 16px; font-weight: 800; }
-
         .pillar p { font-size: 14px; color: #555; margin-top: 6px; }
-
         .price {
-            margin: 40px 0;
-            padding: 36px 28px;
-            text-align: center;
-            background: #f5f5f5;
-            border-radius: 20px;
+            margin: 40px 0; padding: 36px 28px; text-align: center;
+            background: #f5f5f5; border-radius: 20px;
         }
-
         .price .label { font-size: 12px; font-weight: 800; letter-spacing: .15em; color: #888; }
-
         .price .amount { font-size: 38px; font-weight: 900; margin-top: 6px; }
-
         .price .pro { font-size: 15px; font-weight: 800; margin-top: 4px; }
-
         .price .note { font-size: 13px; color: #777; margin-top: 10px; }
-
         .maker { margin: 24px 0; padding: 32px 4px; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
-
         .maker h2 { font-size: 17px; font-weight: 800; margin-bottom: 12px; }
-
         .maker p { font-size: 14px; color: #444; margin-top: 8px; }
-
         .faq { padding: 24px 0 56px; }
-
         .faq h2 { font-size: 20px; font-weight: 900; margin-bottom: 16px; }
-
         .faq details { border-top: 1px solid #eee; padding: 16px 0; }
-
         .faq summary { font-size: 15px; font-weight: 700; cursor: pointer; }
-
         .faq details p { font-size: 14px; color: #555; margin-top: 8px; }
-
         footer { border-top: 1px solid #eee; padding: 28px 0 44px; font-size: 12px; color: #999; text-align: center; }
-
         footer a { color: #999; }
     </style>
 </head>
@@ -111,6 +75,8 @@
             <span class="badge">サブスクなし</span>
             <span class="badge">サーバーなし</span>
         </div>
+        <!-- 🚀 补上多语言提示 -->
+        <p class="langs">英語・ドイツ語・フランス語・スペイン語・日本語に対応。</p>
     </section>
 
     <section class="section">
@@ -126,7 +92,7 @@
             <div class="icon">🔒</div>
             <div>
                 <h3>お金のデータは、iPhoneの外に出ません。</h3>
-                <p>NookWalletにサーバーはありません。バックアップはご自身のiCloudへ直接保存されます――読めるのはご本人だけです。オフラインでも全機能が動きます。開発者にもデータは見えません。</p>
+                <p>NookWalletにサーバーはありません。バックアップはご自身のiCloudへ直接保存されるか、JSONファイルとしてご自身で保管できます――読めるのはご本人だけです。オフラインでも全機能が動きます。開発者にもデータは見えません。</p>
             </div>
         </div>
         <div class="pillar">
@@ -170,6 +136,11 @@
         <details>
             <summary>データはどこに保存されますか？</summary>
             <p>すべてiPhoneの中に保存されます。iCloudバックアップは任意機能で、設定からいつでもオフにできます。バックアップはご自身のiCloudアカウントに直接保存され、開発者を含め誰もアクセスできません。端末内だけで使うことも、JSONファイルでのバックアップも可能です。</p>
+        </details>
+        <!-- 🚀 补上 3秒对账 FAQ -->
+        <details>
+            <summary>「3秒で終わる」とはどういう仕組みですか？</summary>
+            <p>毎日の取引を1件ずつ入力する必要はありません。ご自身の銀行アプリで現在の残高を確認し、その数字をNookWalletに入力するだけです。もしアプリ内の記録と実際の残高に差があれば、NookWalletが瞬時にその差額（例：+￥3,000）を計算して表示します。それをワンタップで修正すれば完了です。面倒なカテゴリ分類もありません。</p>
         </details>
         <details>
             <summary>なぜカテゴリがないのですか？</summary>
